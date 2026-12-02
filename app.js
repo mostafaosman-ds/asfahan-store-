@@ -26,6 +26,7 @@ const LS_ORDERS   = "asfahan_orders_v1";
 const LS_CART     = "asfahan_cart_v1";
 const LS_ADMIN_PW = "asfahan_admin_pw";
 
+// تم إزالة كلمة images/ من مسارات الصور هنا
 const DEFAULT_PRODUCTS = [
   {
     id: "p1", name: "سوفاج بارفيوم", cat: "men",
@@ -33,7 +34,7 @@ const DEFAULT_PRODUCTS = [
     notes: "مقدمة: برغموت، فلفل · قلب: الخزامى، الباتشولي · قاعدة: الأمبروكسان، خشب الأرز",
     notesObj: { top: "برغموت، فلفل", heart: "الخزامى، الباتشولي", base: "الأمبروكسان، خشب الأرز" },
     strength: 92, strengthLabel: "ثبات استثنائي",
-    img: "images/sauvage.jpg", 
+    img: "sauvage.jpg", 
     prices: { "30": 350, "50": 500, "100": 800 },
     active: true
   },
@@ -43,7 +44,7 @@ const DEFAULT_PRODUCTS = [
     notes: "مقدمة: زهر جوزة الطيب · قلب: أوراق البنفسج · قاعدة: نجيل الهند، المسك",
     notesObj: { top: "زهر جوزة الطيب", heart: "أوراق البنفسج", base: "نجيل الهند، المسك" },
     strength: 85, strengthLabel: "ثبات قوي جداً",
-    img: "images/fahrenheit.jpg",
+    img: "fahrenheit.jpg",
     prices: { "30": 300, "50": 450, "100": 700 },
     active: true
   },
@@ -53,7 +54,7 @@ const DEFAULT_PRODUCTS = [
     notes: "مقدمة: الجريب فروت، أوراق البنفسج · قلب: نسيم البحر، أخشاب الورد · قاعدة: الأمبرغريس، خشب العنبر",
     notesObj: { top: "الجريب فروت، أوراق البنفسج", heart: "نسيم البحر، أخشاب الورد", base: "الأمبرغريس، خشب العنبر" },
     strength: 88, strengthLabel: "ثبات قوي",
-    img: "images/invictus.jpg",
+    img: "invictus.jpg",
     prices: { "30": 280, "50": 420, "100": 680 },
     active: true
   },
@@ -63,7 +64,7 @@ const DEFAULT_PRODUCTS = [
     notes: "مقدمة: الزنجبيل، الجريب فروت · قلب: الفانيليا، القرفة والتفاح · قاعدة: أخشاب الكشمير، الباتشولي",
     notesObj: { top: "الزنجبيل، الجريب فروت", heart: "الفانيليا، القرفة والتفاح", base: "أخشاب الكشمير، الباتشولي" },
     strength: 90, strengthLabel: "ثبات قوي جداً",
-    img: "images/pure-xs.jpg",
+    img: "pure-xs.jpg",
     prices: { "30": 270, "50": 400, "100": 650 },
     active: true
   },
@@ -73,7 +74,7 @@ const DEFAULT_PRODUCTS = [
     notes: "مقدمة: الأناناس، البرغموت · قلب: الباتشولي، الياسمين المغربي · قاعدة: المسك، الفانيليا",
     notesObj: { top: "الأناناس، البرغموت", heart: "الباتشولي، الياسمين المغربي", base: "المسك، الفانيليا" },
     strength: 95, strengthLabel: "ثبات أسطوري",
-    img: "images/creed.jpg",
+    img: "creed.jpg",
     prices: { "30": 400, "50": 600, "100": 950 },
     active: true
   },
@@ -83,7 +84,7 @@ const DEFAULT_PRODUCTS = [
     notes: "مقدمة: الخوخ، وبراعم التفاح · قلب: الأناناس، بلوسام · قاعدة: المسك، والورد البري",
     notesObj: { top: "الخوخ، وبراعم التفاح", heart: "الأناناس، بلوسام", base: "المسك، والورد البري" },
     strength: 93, strengthLabel: "ثبات استثنائي",
-    img: "images/madawi.jpg",
+    img: "madawi.jpg",
     prices: { "30": 220, "50": 350, "100": 550 },
     active: true
   },
@@ -93,7 +94,7 @@ const DEFAULT_PRODUCTS = [
     notes: "مقدمة: الفراولة، الكرز · قلب: الياسمين، البنفسج · قاعدة: المسك، خشب الصندل",
     notesObj: { top: "الفراولة، الكرز", heart: "الياسمين، البنفسج", base: "المسك، خشب الصندل" },
     strength: 80, strengthLabel: "ثبات جيد",
-    img: "images/body-spray.jpg", 
+    img: "body-spray.jpg", 
     prices: { "30": 250, "50": 380, "100": 600 },
     active: true
   },
@@ -103,7 +104,7 @@ const DEFAULT_PRODUCTS = [
     notes: "خلطة شرقية فاخرة من العود الكمبودي، العنبر، والمسك الأبيض المعتق",
     notesObj: { top: "ورد طائفي", heart: "عود كمبودي", base: "عنبر ومسك" },
     strength: 96, strengthLabel: "ثبات استثنائي",
-    img: "images/mabkhara.jpg", 
+    img: "mabkhara.jpg", 
     prices: { "30": 150, "50": 220, "100": 350 },
     active: true
   }
@@ -698,9 +699,6 @@ function initAdmin() {
   }
 }
 
-/* ============================================================
-   SMART FRAGRANCE ADVISOR
-   ============================================================ */
 function initAdvisor() {
   const advisorBtn = document.getElementById("smartAdvisorBtn");
   const advisorModal = document.getElementById("advisorModal");
